@@ -1,0 +1,19 @@
+It's always convenient and joyful to own a car. But it can be challenging to buy a new car. People are always confused about car models and stuck in choosing the best car. It is only because they are not planned. If you are the one to buy a car, you will surely be in search of the best car model that can meet your needs within your budget. So, instead of wasting your time with dealers, plan properly before investing in an auto.
+It is noted that car prices are quite high. The main reason is the high demand. So, it's important to learn how to save money when buying a car.
+## Know what you can afford:
+Before purchasing a car, be clear about the budget. Consider all your expenses and then select a budget for a car. The best strategy is to start saving earlier to get the best car model that meets your needs. This will help you eliminate all issues at the time of purchase.
+Do proper research on the car model and select the one that best suits your needs and budget.
+## Compare prices with multiple dealers:
+After selecting a car model, make sure to know its exact cost in the market. For that, visit different dealers and compare the prices of the model that you have selected. This will help you to get an estimate of the average price of the car. Thus, it is the best way to save money when buying a car.
+## Negotiate on prices:
+Negotiation on car prices is the best way to save money when buying a car, and it is only possible if you know which model to buy and what is the actual worth. Thus, make sure to get the exact rates of a car by negotiation. If a dealer is not willing to change prices, consider another option rather than paying extra costs. 
+## Wait for the right time:
+Investing in auto can be challenging if you are not familiar with the strategies of buying a car. The holiday season is the best time to get cars at affordable rates. This is the time when dealers give different discount offers that reduce the overall prices of cars. So, buying a car at the right time is the best way to save money.
+On the other hand, the month of October is the best time of year to buy a car at reasonable prices. It is a time when manufacturers announce new car models and offer discounts on their prices. Thus, it's the best time to get a car at affordable prices and save money on a new car purchase.
+## Skip for loan and pay in cash:
+Many dealers offer the option of purchasing a car on loan. However, buying a car on loan adds interest, which increases the price. So always consider the option of cash payment. 
+## Consider the warranty of the car:
+Car dealers sell both new and used cars. Used cars are less expensive but lack the option of a warranty. The warranty saves buyers from additional expenses in case of car repair and maintenance. 
+Besides that, make sure to consider the car insurance policies. Read the vehicle purchase contract properly before purchasing. Ensure that the dealer has mentioned the exact price of the car and you are not paying unnecessary charges. Thus, buying a car under warranty and considering the insurance policy of a car is quite helpful to save move when buying a car.
+## Car shipping:
+Besides car purchasing, car shipping is also a necessary thing to consider. After buying a car, you have to take it to your living place. You can drive a car for short distances but you have to ship it for long distances. Always select a well-reputed [car hauler](https://www.allstatetostateautotransport.com/vehicle-shipping/) to transport your vehicle safely. Do proper research before selecting a shipping company. It will help you to save money on shipping, and thus, your budget will be maintained.
